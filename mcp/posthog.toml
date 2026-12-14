@@ -1,0 +1,6 @@
+name = "PostHog"
+description = "PostHog's official remote MCP server — query product analytics, funnels, HogQL insights, feature flags, and experiments."
+
+[transport]
+kind = "http"
+url = "https://mcp.posthog.com/mcp"
