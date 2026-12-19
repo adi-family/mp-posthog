@@ -1,0 +1,12 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives PostHog HTTP Webhook Destination and alert deliveries, verifies an optional shared secret header, emits posthog.<event> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "posthog-webhook.ts"
+
+[extra]
+webhook_secret_env = "POSTHOG_WEBHOOK_SECRET"
+secret_header = "x-posthog-webhook-secret"
+agent = ""
+events = "*"
+emit_events = "true"
